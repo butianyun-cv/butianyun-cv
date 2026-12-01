@@ -1,0 +1,55 @@
+
+    <html lang="zh">
+        <head>
+        <meta charset="UTF-8" />
+        <title>OPENVINO模型转换软件V1.0操作手册</title>
+        </head>
+        <body>
+        <a name="butianyun_document_top">
+        <h1>OPENVINO模型转换软件V1.0操作手册</h1>
+        <br>
+        <ul class="butianyun_document_catalog_chapter">
+    <li><a href="#butianyun_chapter_top_1">A这个软件是什么</a>)
+          <li><a href="#butianyun_chapter_top_2">B如何实施模型转换</a>)
+          <li><a href="#butianyun_chapter_top_3">C如何查看转换结果</a>)
+          
+        </ul>
+        <br><br><br>
+<a name="butianyun_chapter_top_1"><br><a href="#butianyun_document_top">^</a><br><H2>A这个软件是什么</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_1_1">A这个软件是什么</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_1_1">A这个软件是什么</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_1_1"><H3 class="butianyun_document_segment_title">A这个软件是什么</H3><A NAME="butianyun_detail_1_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">A这个软件是什么</H4><br><IMG src="1_A这个软件是什么/img_A这个软件是什么_A这个软件是什么_A这个软件是什么_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">OPENVINO模型转换软件是什么？
+</font></p><p><font size="10px">实现YOLO PT格式的模型
+转换为YOLO OPENVINO格式的模型。
+仅仅是数据存储格式发生了变化，
+模型结构都是YOLO的网络整体结构，
+网络功能还是YOLO的各种视觉任务。
+比如：
+做目标检测任务的模型，
+在转换格式以后，
+仍然是做目标检测。
+</font></p><a name="butianyun_chapter_top_2"><br><a href="#butianyun_document_top">^</a><br><H2>B如何实施模型转换</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_2_1">A如何实施模型转换</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_2_1_1">A如何实施模型转换</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_2_1"><H3 class="butianyun_document_segment_title">A如何实施模型转换</H3><A NAME="butianyun_detail_2_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_2">^</a><br><H4  class="butianyun_document_detail_title">A如何实施模型转换</H4><br><IMG src="2_B如何实施模型转换/img_B如何实施模型转换_A如何实施模型转换_A如何实施模型转换_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">OPENVINO模型转换软件如何实施模型转换？
+</font></p><p><font size="10px">一：指定模型。
+点击<指定模型>，
+指定一个YOLO PT格式的模型，
+比如目标检测模型model.pt。
+二：指定转换参数。
+A：指定量化类型。
+NONE：不进行量化操作。
+FLOAT16：进行FLOAT16精度的量化操作。
+INT8：进行INT8精度的量化操作。
+B：指定图像尺寸。
+YOLOv8版本输入图像分辨率640X640。
+三：完成转换。
+点击<开始转换>，
+软件运行转换过程，
+实现YOLO PT格式的模型转换为YOLO OPENVINO格式的模型。
+</font></p><a name="butianyun_chapter_top_3"><br><a href="#butianyun_document_top">^</a><br><H2>C如何查看转换结果</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_3_1">A如何查看转换结果</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_3_1_1">A如何查看转换结果</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_3_1"><H3 class="butianyun_document_segment_title">A如何查看转换结果</H3><A NAME="butianyun_detail_3_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_3">^</a><br><H4  class="butianyun_document_detail_title">A如何查看转换结果</H4><br><IMG src="3_C如何查看转换结果/img_C如何查看转换结果_A如何查看转换结果_A如何查看转换结果_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">OPENVINO模型转换软件如何查看转换结果？
+</font></p><p><font size="10px">在转换完成以后，
+点击<打开保存目录>，
+打开结果目录：
+该目录保存的是OPENVINO格式的模型：
+model.xml。
+该模型能用于
+基于OPENVINO技术的各种视觉技术应用程序。
+</font></p>
+        </body>
+        </html>
+    
