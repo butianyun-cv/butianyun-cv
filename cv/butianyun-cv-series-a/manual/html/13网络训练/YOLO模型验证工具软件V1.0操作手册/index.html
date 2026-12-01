@@ -1,0 +1,85 @@
+
+    <html lang="zh">
+        <head>
+        <meta charset="UTF-8" />
+        <title>模型验证工具软件V1.0操作手册</title>
+        </head>
+        <body>
+        <a name="butianyun_document_top">
+        <h1>模型验证工具软件V1.0操作手册</h1>
+        <br>
+        <ul class="butianyun_document_catalog_chapter">
+    <li><a href="#butianyun_chapter_top_1">A这个软件是什么</a>)
+          <li><a href="#butianyun_chapter_top_2">B如何开始验证</a>)
+          <li><a href="#butianyun_chapter_top_3">C验证结果怎么看</a>)
+          
+        </ul>
+        <br><br><br>
+<a name="butianyun_chapter_top_1"><br><a href="#butianyun_document_top">^</a><br><H2>A这个软件是什么</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_1_1">A这个软件是什么</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_1_1">A这个软件是什么</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_1_1"><H3 class="butianyun_document_segment_title">A这个软件是什么</H3><A NAME="butianyun_detail_1_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">A这个软件是什么</H4><br><IMG src="1_A这个软件是什么/img_A这个软件是什么_A这个软件是什么_A这个软件是什么_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">YOLO模型验证工具软件是什么？
+</font></p><p><font size="10px">YOLO目标检测模型验证工具软件
+对指定的数据集、
+使用指定的模型，
+进行目标检测，
+统计出以下数据：
+准确、漏检、误检、低框、错类、乱检。
+各项数据解释如下：
+准确：
+表示预测结果和GT目标相符：
+类型正确，边界框IOU符合。
+漏检：
+表示一部分GT目标没有检测出来。
+误检：
+表示没有GT目标，凭空检测出结果。
+低框：
+表示预测结果类型正确，但是IOU不符合。
+错类：
+表示预测结果IOU符合，但是类型错误。
+乱检：
+表示预测结果类型错误，而且IOU不符合。
+软件提供了多种统计结果数据。
+</font></p><a name="butianyun_chapter_top_2"><br><a href="#butianyun_document_top">^</a><br><H2>B如何开始验证</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_2_1">A如何开始验证</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_2_1_1">A如何开始验证</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_2_1"><H3 class="butianyun_document_segment_title">A如何开始验证</H3><A NAME="butianyun_detail_2_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_2">^</a><br><H4  class="butianyun_document_detail_title">A如何开始验证</H4><br><IMG src="2_B如何开始验证/img_B如何开始验证_A如何开始验证_A如何开始验证_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">YOLO模型验证工具软件如何开始验证？
+</font></p><p><font size="10px">一：指定数据集。
+点击<指定数据集>，
+选取一个目标检测任务的数据集目录。
+二：指定模型。
+点击<指定模型>，
+选取一个目标检测任务的模型。
+三：开始验证。
+点击<开始验证>，
+启动验证过程。
+在验证过程中，
+软件使用指定的模型，
+对指定的数据集的每一个图片，
+使用YOLO框架进行目标检测，
+比对预测结果和GT目标
+的类型、边界框。
+</font></p><a name="butianyun_chapter_top_3"><br><a href="#butianyun_document_top">^</a><br><H2>C验证结果怎么看</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_3_1">A验证结果怎么看</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_3_1_1">A验证结果怎么看</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_3_1"><H3 class="butianyun_document_segment_title">A验证结果怎么看</H3><A NAME="butianyun_detail_3_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_3">^</a><br><H4  class="butianyun_document_detail_title">A验证结果怎么看</H4><br><IMG src="3_C验证结果怎么看/img_C验证结果怎么看_A验证结果怎么看_A验证结果怎么看_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">YOLO模型验证工具软件验证结果怎么看？
+</font></p><p><font size="10px">点击<验证结果>，
+打开验证结果目录。
+包括以下数据：
+一：统计报告。
+统计报告存储在这个文件中：
+verify.log。
+A：完整数据集的整体指标。
+B：训练集、验证集、测试集的独立指标。
+C：按类型分别统计指标。
+D：按目标数量统计指标。
+E：按图片数量统计指标。
+每一个统计结果
+有以下统计条目：
+准确率、漏检率、误检率、
+低框率、错类率、乱检率。
+二：统计报告。
+统计报告数据，
+包括上述统计报告的具体数据，
+存储在这个JSON文件中：
+verify_report.json。
+三：统计结果。
+数据集每一个图片的检测结果，
+包括类型和检测框数据，
+存储在这个JSON文件中：
+verify_result.json。
+</font></p>
+        </body>
+        </html>
+    

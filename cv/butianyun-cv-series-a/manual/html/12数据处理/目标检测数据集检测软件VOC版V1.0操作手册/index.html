@@ -1,0 +1,74 @@
+
+    <html lang="zh">
+        <head>
+        <meta charset="UTF-8" />
+        <title>目标检测数据集检测软件VOC版V1.0操作手册</title>
+        </head>
+        <body>
+        <a name="butianyun_document_top">
+        <h1>目标检测数据集检测软件VOC版V1.0操作手册</h1>
+        <br>
+        <ul class="butianyun_document_catalog_chapter">
+    <li><a href="#butianyun_chapter_top_1">目标检测数据集检测软件VOC版</a>)
+          
+        </ul>
+        <br><br><br>
+<a name="butianyun_chapter_top_1"><br><a href="#butianyun_document_top">^</a><br><H2>目标检测数据集检测软件VOC版</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_1_1">目标检测数据集检测软件VOC版</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_1_1">功能</A><LI><A HREF="#butianyun_detail_1_1_2">参数</A><LI><A HREF="#butianyun_detail_1_1_3">结果</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_1_1"><H3 class="butianyun_document_segment_title">目标检测数据集检测软件VOC版</H3><A NAME="butianyun_detail_1_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">功能</H4><br><IMG src="1_目标检测数据集检测软件VOC版/img_目标检测数据集检测软件VOC版_目标检测数据集检测软件VOC版_功能_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">目标检测数据集检测软件VOC版功能
+</font></p><p><font size="10px">一：软件功能。
+butianyun_cv_dataset_detector_voc_od.exe
+目标检测数据集检测软件VOC版
+对输入数据集进行检测，
+分离出几种图片，包括：
+存在正常物体的图片、
+存在大尺寸物体的图片、
+存在小尺寸物体的图片、
+不存在物体的图片。
+过滤出包括人体的图片。
+</font></p><A NAME="butianyun_detail_1_1_2"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">参数</H4><br><IMG src="1_目标检测数据集检测软件VOC版/img_目标检测数据集检测软件VOC版_目标检测数据集检测软件VOC版_参数_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">目标检测数据集检测软件VOC版程序参数
+</font></p><p><font size="10px">一：源目录。
+--from-dir
+源数据集目录。
+二：图像目录。
+--to-image-dir
+保存已标记图像的目录。
+三：新数据集目录。
+--to-dir
+保存新数据集的目录。
+四：图片数量比例。
+--to-rate
+训练和验证的图片数量比例。
+五：过滤小物体。
+--filter-small-object
+是否过滤小尺寸物体。
+六：小物体尺寸。
+--small-object-size
+小物体的宽度。
+六：过滤大物体。
+--filter-large-object
+是否过滤大尺寸物体。
+七：大物体尺寸。
+--large-object-size
+大物体的宽度。
+八：过滤人体。
+--filter-person
+是否过滤包括人体的图片。
+</font></p><A NAME="butianyun_detail_1_1_3"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">结果</H4><br><IMG src="1_目标检测数据集检测软件VOC版/img_目标检测数据集检测软件VOC版_目标检测数据集检测软件VOC版_结果_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">目标检测数据集检测软件VOC版运行结果
+</font></p><p><font size="10px">一：数据集。
+--to-dir
+参数设定的目标数据集目录
+result
+目录保存了已分离的各种数据集。
+二：图片。
+--to-image-dir
+参数设定的图片目录
+imgs
+目录保存了已分离的各种图片。
+三：类型。
+N表示正常物体，
+S表示小物体。
+L表示大物体。
+U表示没有物体。
+</font></p>
+        </body>
+        </html>
+    
