@@ -846,14 +846,12 @@
       <priority>0.8</priority>
     </url>
 
-  
     <url>
       <loc>https://butianyun.com/cv/butianyun-cv-series-a/sale.html</loc>
       <lastmod>2026-10-22T16:34:29.730Z</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
     </url>
-
 
     <url>
       <loc>https://butianyun.com/cv/butianyun-cv-series-a/distribution.html</loc>
@@ -862,7 +860,6 @@
       <priority>0.8</priority>
     </url>
 
-  
     <url>
       <loc>https://butianyun.com/cv/butianyun-cv-series-a/faq.html</loc>
       <lastmod>2026-10-22T16:34:29.730Z</lastmod>
@@ -870,14 +867,12 @@
       <priority>0.8</priority>
     </url>
 
-
     <url>
       <loc>https://butianyun.com/llms.txt</loc>
       <lastmod>2026-10-22T16:34:29.730Z</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
     </url>
-
 
     <url>
       <loc>https://butianyun.com/cv/butianyun-cv-series-a/butianyun_cv_purchase_faq.html</loc>
@@ -895,6 +890,27 @@
   
     <url>
       <loc>https://butianyun.com/cv/butianyun-cv-series-a/theory/index.html</loc>
+      <lastmod>2026-11-01T00:00:00.000Z</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.8</priority>
+    </url>
+
+  <url>
+      <loc>https://butianyun.com/product/butianyun-wemedia-studio/manual/index.html</loc>
+      <lastmod>2026-11-01T00:00:00.000Z</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.8</priority>
+    </url>
+
+  <url>
+      <loc>https://butianyun.com/product/butianyun-blog-studio/manual/index.html</loc>
+      <lastmod>2026-11-01T00:00:00.000Z</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.8</priority>
+    </url>
+
+  <url>
+      <loc>https://butianyun.com/product/butianyun-action-exercise/manual/index.html</loc>
       <lastmod>2026-11-01T00:00:00.000Z</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
