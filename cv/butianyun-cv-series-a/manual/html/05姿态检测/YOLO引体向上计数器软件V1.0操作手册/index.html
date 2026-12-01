@@ -1,0 +1,68 @@
+
+    <html lang="zh">
+        <head>
+        <meta charset="UTF-8" />
+        <title>YOLO引体向上计数器软件V1.0操作手册</title>
+        </head>
+        <body>
+        <a name="butianyun_document_top">
+        <h1>YOLO引体向上计数器软件V1.0操作手册</h1>
+        <br>
+        <ul class="butianyun_document_catalog_chapter">
+    <li><a href="#butianyun_chapter_top_1">YOLO引体向上计数器软件</a>)
+          
+        </ul>
+        <br><br><br>
+<a name="butianyun_chapter_top_1"><br><a href="#butianyun_document_top">^</a><br><H2>YOLO引体向上计数器软件</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_1_1">引体向上计数器软件</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_1_1">功能</A><LI><A HREF="#butianyun_detail_1_1_2">参数</A><LI><A HREF="#butianyun_detail_1_1_3">结果</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_1_1"><H3 class="butianyun_document_segment_title">引体向上计数器软件</H3><A NAME="butianyun_detail_1_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">功能</H4><br><IMG src="1_YOLO引体向上计数器软件/img_YOLO引体向上计数器软件_引体向上计数器软件_功能_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">YOLO引体向上计数器软件
+</font></p><p><font size="10px">一：软件功能。
+butianyun_yolo_pull_up_detection.exe
+YOLO引体向上计数器软件
+用人体姿态检测模型，
+对指定视频进行
+人体姿态检测，
+分析出人体引体向上动作的次数。
+</font></p><A NAME="butianyun_detail_1_1_2"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">参数</H4><br><IMG src="1_YOLO引体向上计数器软件/img_YOLO引体向上计数器软件_引体向上计数器软件_参数_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">YOLO引体向上计数器软件
+</font></p><p><font size="10px">一：检测参数。
+CONF
+人体姿态检测置信度。
+IOU
+人体姿态检测IOU。
+二：操作面板。
+点击<指定模型>，
+设定一个人体姿态检测模型。
+点击<指定视频>，
+设定一个引体向上动作视频。
+三：开始检测。
+点击<开始检测>，
+启动人体姿态检测过程。
+在视频画面出现以后，
+在视频画面中点击<单杠>所在位置，
+设定单杠坐标，
+界面中出现一条黑色水平线。
+</font></p><A NAME="butianyun_detail_1_1_3"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">结果</H4><br><IMG src="1_YOLO引体向上计数器软件/img_YOLO引体向上计数器软件_引体向上计数器软件_结果_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">YOLO引体向上计数器软件
+</font></p><p><font size="10px">一：引体向上计数器。
+软件分析人体动作状态，
+统计出引体向上运动的次数，
+在界面右侧显示运动次数。
+二：人体姿态检测结果序列。
+在界面右侧列出了
+人体姿态检测结果，
+根据画面中颈部的坐标变化，
+以及颈部和杠杆的相对坐标关系，
+分析出动作状态是上升还是下降。
+上升时颈部从低于杠杆上升到高于杠杆，
+下降时颈部从高于杠杆下降到低于杠杆。
+三：引体向上动作序列。
+在界面右侧列出了
+动作状态的变化趋势。
+如果经历了完整的从上升到下降的过程，
+则表示一次完整的引体向上动作，
+引体向上计数器加一。
+四：保存结果。
+点击<保存结果>，
+动作数据以JSON格式
+保存到pullup.json。
+</font></p>
+        </body>
+        </html>
+    
