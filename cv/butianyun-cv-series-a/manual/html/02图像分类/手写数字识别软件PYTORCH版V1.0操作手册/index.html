@@ -1,0 +1,68 @@
+
+    <html lang="zh">
+        <head>
+        <meta charset="UTF-8" />
+        <title>手写数字识别软件PYTORCH版V1.0操作手册</title>
+        </head>
+        <body>
+        <a name="butianyun_document_top">
+        <h1>手写数字识别软件PYTORCH版V1.0操作手册</h1>
+        <br>
+        <ul class="butianyun_document_catalog_chapter">
+    <li><a href="#butianyun_chapter_top_1">A手写数字识别软件</a>)
+          
+        </ul>
+        <br><br><br>
+<a name="butianyun_chapter_top_1"><br><a href="#butianyun_document_top">^</a><br><H2>A手写数字识别软件</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_1_1">A如何开始训练</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_1_1">A如何开始训练</A></UL><LI><A HREF="#butianyun_segment_1_2">B如何保存结果</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_2_1">A如何保存结果</A></UL><LI><A HREF="#butianyun_segment_1_3">C如何进行测试</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_3_1">A如何开始训练</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_1_1"><H3 class="butianyun_document_segment_title">A如何开始训练</H3><A NAME="butianyun_detail_1_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">A如何开始训练</H4><br><IMG src="1_A手写数字识别软件/img_A手写数字识别软件_A如何开始训练_A如何开始训练_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">手写数字识别软件PYTORCH版如何训练？
+</font></p><p><font size="10px">一：指定数据集。
+FROM SCRATCH版本软件使用Python开发。
+PYTORCH版本软件使用Pytorch框架开发。
+软件使用MNIST数据集开展模型训练。
+MNIST数据集是手写数字识别专用数据集。
+每一个图片是一个手写数字的图片，
+用于图像分类任务。
+通过以下这个系统变量
+BUTIANYUN_DATASET_MNIST_PATH
+设定MNIST数据集目录。
+注意：
+指定的数据集目录中必须有
+名称为MNIST的目录。
+二：加载数据集。
+在软件界面上，
+点击<加载数据集>，
+加载系统变量指定的数据集。
+三：开始训练。
+点击<开始训练>，
+启动训练过程。
+四：保存训练模型。
+在完成训练以后，
+点击<保存训练模型>，
+保存训练出来的模型。
+</font></p><A NAME="butianyun_segment_1_2"><H3 class="butianyun_document_segment_title">B如何保存结果</H3><A NAME="butianyun_detail_1_2_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">A如何保存结果</H4><br><IMG src="1_A手写数字识别软件/img_A手写数字识别软件_B如何保存结果_A如何保存结果_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">手写数字识别软件PYTORCH版如何保存结果？
+</font></p><p><font size="10px">在训练完成时，
+软件会自动保存模型到
+butianyun_digit_mlp.pth。
+点击<保存训练模型>，
+保存模型为指定名称的模型。
+比如：
+butianyun_digit_mlp_test.pth。
+</font></p><A NAME="butianyun_segment_1_3"><H3 class="butianyun_document_segment_title">C如何进行测试</H3><A NAME="butianyun_detail_1_3_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">A如何开始训练</H4><br><IMG src="1_A手写数字识别软件/img_A手写数字识别软件_C如何进行测试_A如何开始训练_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">手写数字识别软件PYTORCH版如何进行测试？
+</font></p><p><font size="10px">一：加载模型。
+点击<加载模型>，
+加载已训练完成的模型。
+比如：
+butianyun_digit_mlp_test.pth。
+二：检测图片。
+点击<检测图片>，
+指定图片，
+完成检测。
+三：检测结果。
+在软件界面上，
+左侧显示所检测的图片，
+右侧显示检测的结果。
+如图所示检测结果为4，
+与图片相符。
+</font></p>
+        </body>
+        </html>
+    

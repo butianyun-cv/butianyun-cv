@@ -1,0 +1,72 @@
+
+    <html lang="zh">
+        <head>
+        <meta charset="UTF-8" />
+        <title>彩色图像物体分类软件V1.0操作手册</title>
+        </head>
+        <body>
+        <a name="butianyun_document_top">
+        <h1>彩色图像物体分类软件V1.0操作手册</h1>
+        <br>
+        <ul class="butianyun_document_catalog_chapter">
+    <li><a href="#butianyun_chapter_top_1">A彩色图像物体分类软件</a>)
+          
+        </ul>
+        <br><br><br>
+<a name="butianyun_chapter_top_1"><br><a href="#butianyun_document_top">^</a><br><H2>A彩色图像物体分类软件</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_1_1">A如何应用训练功能</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_1_1">A如何应用训练功能</A></UL><LI><A HREF="#butianyun_segment_1_2">B如何应用测试功能</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_2_1">A如何应用测试功能</A></UL><LI><A HREF="#butianyun_segment_1_3">C如何应用预测功能</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_3_1">A如何应用预测功能</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_1_1"><H3 class="butianyun_document_segment_title">A如何应用训练功能</H3><A NAME="butianyun_detail_1_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">A如何应用训练功能</H4><br><IMG src="1_A彩色图像物体分类软件/img_A彩色图像物体分类软件_A如何应用训练功能_A如何应用训练功能_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">彩色图像物体分类软件如何训练？
+</font></p><p><font size="10px">一：CIFA数据集是什么？
+CIFA数据集是一个图像分类数据集。
+包括训练集和测试集。
+存在airplane、dog、truck等十种物体。
+二：如何训练？
+使用如下参数启动图像分类训练过程：
+butianyun_cv_classification_cifa.exe
+这是彩色图片图像分类程序。
+--train
+表示运行训练任务。
+--dataset_path=E:\cv\ds\CIFAR10\cifar10
+表示使用的数据集的目录。
+三：训练结果在哪里？
+这个程序使用CPU进行训练，
+一个多小时以后，
+训练完成，
+在运行程序所在目录产生了一个PTH文件。
+butianyun_classification_cifa.pth
+这是训练完成的彩色图像分类模型。
+</font></p><A NAME="butianyun_segment_1_2"><H3 class="butianyun_document_segment_title">B如何应用测试功能</H3><A NAME="butianyun_detail_1_2_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">A如何应用测试功能</H4><br><IMG src="1_A彩色图像物体分类软件/img_A彩色图像物体分类软件_B如何应用测试功能_A如何应用测试功能_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">彩色图像物体分类软件如如何应用测试功能？
+</font></p><p><font size="10px">一：程序运行参数。
+--dataset_path
+指定数据集目录。
+--test
+表示本次运行
+是使用已训练的模型
+butianyun_classification_cifa.pth
+对测试集进行图像分类，
+获取测试集准确率。
+二：测试结果。
+对于CIFA数据集，
+从输出信息看到的
+测试集准确率是百分之七十以上。
+</font></p><A NAME="butianyun_segment_1_3"><H3 class="butianyun_document_segment_title">C如何应用预测功能</H3><A NAME="butianyun_detail_1_3_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">A如何应用预测功能</H4><br><IMG src="1_A彩色图像物体分类软件/img_A彩色图像物体分类软件_C如何应用预测功能_A如何应用预测功能_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">彩色图像物体分类软件如如何应用预测功能？
+</font></p><p><font size="10px">一：图片路径列表。
+系统变量
+BUTIANYUN_PREDICT_IMAGE_PATH
+用于指定预测图片路径列表，
+图片之间使用逗号分隔。
+二：开始预测。
+--predict
+参数表示本次运行是
+使用已训练的图像分类模型
+butianyun_classification_cifa.pth
+对系统变量指定的图片列表
+依次进行预测。
+三：预测结果。
+每一个图片的预测结果
+输出了图片名称、
+预测的物体类型名称、
+类型编号、
+置信度。
+</font></p>
+        </body>
+        </html>
+    
