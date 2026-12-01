@@ -1,0 +1,74 @@
+
+    <html lang="zh">
+        <head>
+        <meta charset="UTF-8" />
+        <title>数据增强软件CONSOLE版V1.0操作手册</title>
+        </head>
+        <body>
+        <a name="butianyun_document_top">
+        <h1>数据增强软件CONSOLE版V1.0操作手册</h1>
+        <br>
+        <ul class="butianyun_document_catalog_chapter">
+    <li><a href="#butianyun_chapter_top_1">数据增强软件CONSOLE版</a>)
+          
+        </ul>
+        <br><br><br>
+<a name="butianyun_chapter_top_1"><br><a href="#butianyun_document_top">^</a><br><H2>数据增强软件CONSOLE版</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_1_1">数据增强软件CONSOLE版</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_1_1">功能</A><LI><A HREF="#butianyun_detail_1_1_2">参数</A><LI><A HREF="#butianyun_detail_1_1_3">结果</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_1_1"><H3 class="butianyun_document_segment_title">数据增强软件CONSOLE版</H3><A NAME="butianyun_detail_1_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">功能</H4><br><IMG src="1_数据增强软件CONSOLE版/img_数据增强软件CONSOLE版_数据增强软件CONSOLE版_功能_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">数据增强软件CONSOLE版功能
+</font></p><p><font size="10px">一：软件功能。
+butianyun_data_augmentation_console.exe
+数据增强软件CONSOLE版
+对输入数据集的图片和标注
+进行数据增强操作，
+产生输出数据集。
+</font></p><A NAME="butianyun_detail_1_1_2"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">参数</H4><br><IMG src="1_数据增强软件CONSOLE版/img_数据增强软件CONSOLE版_数据增强软件CONSOLE版_参数_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">数据增强软件CONSOLE版程序参数
+</font></p><p><font size="10px">一：输入。
+--input_path
+输入数据集目录。
+二：任务类型。
+--task_type
+数据集任务类型。
+object_detection
+目标检测任务。
+image_classification
+图像分类任务。
+instance_segmentation
+图像分割任务。
+三：输出。
+--output_path
+输出数据集目录。
+四：图片数量系数。
+--image_count_factor
+输入数据集每个图片增加的图片数量。
+如果系数为3，
+输入数据集100个图片，
+那么
+输出数据集图片数量是
+100加上100的3倍，
+等于400。
+五：参数JSON。
+--options_json
+参数JSON文件名称路径。
+这个参数可不指定。
+在使用这个参数时，
+不必指定其它参数。
+建议在这个软件运行以后产生的
+参数JSON文件的基础上进行修改。
+</font></p><A NAME="butianyun_detail_1_1_3"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">结果</H4><br><IMG src="1_数据增强软件CONSOLE版/img_数据增强软件CONSOLE版_数据增强软件CONSOLE版_结果_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">数据增强软件CONSOLE版运行结果
+</font></p><p><font size="10px">一：图片。
+images
+输出数据集图像目录。
+二：标注。
+labels
+输出数据集标注目录。
+三：参数。
+butianyun_augmentation_options.json
+数据增强操作参数JSON格式。
+这个JSON文件作为--options_json参数。
+四：YAML。
+data.yaml
+YOLO数据集参数。
+产生的输出数据集可用于YOLO训练任务。
+</font></p>
+        </body>
+        </html>
+    
