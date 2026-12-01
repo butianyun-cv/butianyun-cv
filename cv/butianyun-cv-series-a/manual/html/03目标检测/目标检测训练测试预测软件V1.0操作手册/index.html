@@ -1,0 +1,95 @@
+
+    <html lang="zh">
+        <head>
+        <meta charset="UTF-8" />
+        <title>目标检测训练测试预测软件PYTORCH版V1.0操作手册</title>
+        </head>
+        <body>
+        <a name="butianyun_document_top">
+        <h1>目标检测训练测试预测软件PYTORCH版V1.0操作手册</h1>
+        <br>
+        <ul class="butianyun_document_catalog_chapter">
+    <li><a href="#butianyun_chapter_top_1">目标检测训练测试预测软件PYTORCH版</a>)
+          
+        </ul>
+        <br><br><br>
+<a name="butianyun_chapter_top_1"><br><a href="#butianyun_document_top">^</a><br><H2>目标检测训练测试预测软件PYTORCH版</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_1_1">目标检测训练测试预测软件</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_1_1">训练</A><LI><A HREF="#butianyun_detail_1_1_2">测试</A><LI><A HREF="#butianyun_detail_1_1_3">预测</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_1_1"><H3 class="butianyun_document_segment_title">目标检测训练测试预测软件</H3><A NAME="butianyun_detail_1_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">训练</H4><br><IMG src="1_目标检测训练测试预测软件PYTORCH版/img_目标检测训练测试预测软件PYTORCH版_目标检测训练测试预测软件_训练_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">目标检测训练测试预测软件训练功能
+</font></p><p><font size="10px">一：训练。
+butianyun_cv_object_detection_main.exe
+目标检测训练测试预测软件PYTORCH版
+能实现PYTORCH模型训练功能。
+二：模式。
+BUTIANYUN_RUN_MODE
+TRAIN表示全新训练模式。
+RESUME表示恢复训练模式。
+三：epoch次数。
+BUTIANYUN_TRAIN_EPOCHS
+训练次数epoch。
+四：学习率。
+BUTIANYUN_TRAIN_LR
+训练学习率。
+五：批次。
+BUTIANYUN_TRAIN_BATCH_SIZE
+每批次图片数量。
+六：数据集。
+BUTIANYUN_TRAIN_DATASET_PATH
+数据集目录。
+七：模型。
+BUTIANYUN_TRAIN_MODEL_PATH
+保存模型文件名称。
+八：源模型。
+BUTIANYUN_TRAIN_SOURCE_MODEL_PATH
+源模型文件名称。
+九：阶段训练结果。
+每一个epoch训练出来的模型，
+保存在butianyun_object_detection_apple_epochs目录。
+十：最终训练结果。
+最后一个epoch训练出来的模型
+butianyun_object_detection_apple.pth。
+</font></p><A NAME="butianyun_detail_1_1_2"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">测试</H4><br><IMG src="1_目标检测训练测试预测软件PYTORCH版/img_目标检测训练测试预测软件PYTORCH版_目标检测训练测试预测软件_测试_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">目标检测训练测试预测软件测试功能
+</font></p><p><font size="10px">一：测试。
+butianyun_cv_object_detection_main.exe
+目标检测训练测试预测软件PYTORCH版
+能实现PYTORCH模型测试功能。
+二：模式。
+BUTIANYUN_RUN_MODE
+TEST表示测试模式。
+三：数据集。
+BUTIANYUN_TRAIN_DATASET_PATH
+数据集目录。
+四：模型。
+BUTIANYUN_TRAIN_MODEL_PATH
+加载模型文件名称。
+五：测试结果。
+test目录的测试集的测试结果，
+包括：
+总体损失loss，
+边界框损失box，
+类别损失cls，
+总体mAP@0.5，
+Apple类型的AP@0.5。
+</font></p><A NAME="butianyun_detail_1_1_3"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">预测</H4><br><IMG src="1_目标检测训练测试预测软件PYTORCH版/img_目标检测训练测试预测软件PYTORCH版_目标检测训练测试预测软件_预测_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">目标检测训练测试预测软件预测功能
+</font></p><p><font size="10px">一：预测。
+butianyun_cv_object_detection_main.exe
+目标检测训练测试预测软件PYTORCH版
+能实现模型预测功能。
+二：模式。
+BUTIANYUN_RUN_MODE
+PREDICT表示预测模式。
+三：模型。
+BUTIANYUN_TRAIN_MODEL_PATH
+加载模型文件名称。
+四：图片。
+BUTIANYUN_PREDICT_IMAGE_PATH
+待预测图片。
+五：预测结果图片。
+保存在data目录的result目录。
+六：效果评估。
+预测结果对比如下：
+训练100个epoch预测效果较差，
+再训练100个epoch预测结果改善显著，
+继续训练100个epoch预测结果效果变化不显著。
+</font></p>
+        </body>
+        </html>
+    

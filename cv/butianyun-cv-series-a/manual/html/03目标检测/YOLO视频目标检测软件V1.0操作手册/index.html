@@ -1,0 +1,70 @@
+
+    <html lang="zh">
+        <head>
+        <meta charset="UTF-8" />
+        <title>YOLO视频目标检测软件V1.0操作手册</title>
+        </head>
+        <body>
+        <a name="butianyun_document_top">
+        <h1>YOLO视频目标检测软件V1.0操作手册</h1>
+        <br>
+        <ul class="butianyun_document_catalog_chapter">
+    <li><a href="#butianyun_chapter_top_1">YOLO视频目标检测软件</a>)
+          
+        </ul>
+        <br><br><br>
+<a name="butianyun_chapter_top_1"><br><a href="#butianyun_document_top">^</a><br><H2>YOLO视频目标检测软件</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_1_1">视频目标检测软件</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_1_1">功能</A><LI><A HREF="#butianyun_detail_1_1_2">参数</A><LI><A HREF="#butianyun_detail_1_1_3">结果</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_1_1"><H3 class="butianyun_document_segment_title">视频目标检测软件</H3><A NAME="butianyun_detail_1_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">功能</H4><br><IMG src="1_YOLO视频目标检测软件/img_YOLO视频目标检测软件_视频目标检测软件_功能_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">YOLO视频目标检测软件功能
+</font></p><p><font size="10px">YOLO视频目标检测软件
+功能如下：
+对指定视频
+使用目标检测模型
+完成目标检测，
+产生各种形式的目标检测结果，
+按形式划分为以下几类：
+图片版：已标记检测目标的图片。
+视频版：已标记检测目标的视频。
+JSON版：存储检测目标的JSON数据文件。
+按数据划分为以下几类：
+完整版：视频的所有画面。
+仅存在目标版：视频中存在检测目标的画面。
+</font></p><A NAME="butianyun_detail_1_1_2"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">参数</H4><br><IMG src="1_YOLO视频目标检测软件/img_YOLO视频目标检测软件_视频目标检测软件_参数_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">YOLO视频目标检软件程序参数
+</font></p><p><font size="10px">一：程序。
+butianyun_yolo_object_detection_video.exe。
+二：参数。
+input_path
+输入视频路径。
+model_path
+YOLOv8模型路径。
+output_path
+输出文件保存目录。
+conf
+置信度。
+iou
+表示IOU。
+classes
+检测目标类别，多个类别用+号分隔。
+三：命令行。
+butianyun_yolo_object_detection_video.exe 
+--input_path=test.mp4 
+--model_path=yolov8n.pt 
+--output_path=result
+</font></p><A NAME="butianyun_detail_1_1_3"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">结果</H4><br><IMG src="1_YOLO视频目标检测软件/img_YOLO视频目标检测软件_视频目标检测软件_结果_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">YOLO视频目标检测运行结果
+</font></p><p><font size="10px">一：视频。
+检测结果视频：
+result\test_detected.mp4
+完整标注视频：
+result\test_full.mp4
+原始画面视频：
+result\test.mp4
+二：图片。
+detected目录
+保存检测结果图片。
+source目录
+保存原始图片。
+三：JSON。
+JSON格式检测结果
+result\test.json
+</font></p>
+        </body>
+        </html>
+    
