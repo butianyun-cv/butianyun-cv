@@ -1,0 +1,84 @@
+
+    <html lang="zh">
+        <head>
+        <meta charset="UTF-8" />
+        <title>YOLO目标追踪软件V1.0操作手册</title>
+        </head>
+        <body>
+        <a name="butianyun_document_top">
+        <h1>YOLO目标追踪软件V1.0操作手册</h1>
+        <br>
+        <ul class="butianyun_document_catalog_chapter">
+    <li><a href="#butianyun_chapter_top_1">YOLO目标追踪软件</a>)
+          
+        </ul>
+        <br><br><br>
+<a name="butianyun_chapter_top_1"><br><a href="#butianyun_document_top">^</a><br><H2>YOLO目标追踪软件</H2><BR><HR><BR><H3>目录</H3><UL class="butianyun_document_catalog_segment"><LI><A HREF="#butianyun_segment_1_1">目标追踪软件</A><UL class="butianyun_document_catalog_detail"><LI><A HREF="#butianyun_detail_1_1_1">功能</A><LI><A HREF="#butianyun_detail_1_1_2">参数</A><LI><A HREF="#butianyun_detail_1_1_3">结果</A></UL></UL><HR  class="butianyun_document_hr"><BR><A NAME="butianyun_segment_1_1"><H3 class="butianyun_document_segment_title">目标追踪软件</H3><A NAME="butianyun_detail_1_1_1"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">功能</H4><br><IMG src="1_YOLO目标追踪软件/img_YOLO目标追踪软件_目标追踪软件_功能_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">YOLO目标追踪软件功能
+</font></p><p><font size="10px">一：软件功能。
+butianyun_object_track.exe
+YOLO目标追踪软件
+基于YOLO目标检测模型，
+或者图像实例分割模型，
+或者姿态检测模型，
+对输入视频进行目标追踪操作，
+分析出视频中的
+每一个目标的出现和消失的状况。
+</font></p><A NAME="butianyun_detail_1_1_2"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">参数</H4><br><IMG src="1_YOLO目标追踪软件/img_YOLO目标追踪软件_目标追踪软件_参数_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">YOLO目标追踪软件程序参数
+</font></p><p><font size="10px">一：追踪器类型。
+botsort
+物体ID更稳定。
+bytetrack
+速度快但是物体ID易变化。
+二：追踪器参数。
+track_high_thresh
+定义高置信检测框，
+track_low_thresh
+定义低分弱检测框，
+new_track_thresh
+新建轨迹阈值
+track_buffer
+轨迹保留帧数。
+match_thresh
+匹配代价。
+fuse_score 
+是否融合分数。
+gmc_method
+全局运动补偿算法。
+三：GMC类型。
+SparseOptFlow
+稀疏光流，速度快、算力消耗低。
+ORB
+暗光场景下稳定，速度比稀疏光流慢。
+SIFT
+GMC 精度最高，算力开销大速度慢
+ECC
+适合小幅、缓慢镜头抖动，速度中等。
+None
+关闭全局运动补偿，速度最快。
+</font></p><A NAME="butianyun_detail_1_1_3"><br><a href="#butianyun_document_top">^</a>&nbsp;&nbsp;&nbsp;<a href="#butianyun_chapter_top_1">^</a><br><H4  class="butianyun_document_detail_title">结果</H4><br><IMG src="1_YOLO目标追踪软件/img_YOLO目标追踪软件_目标追踪软件_结果_0.jpg" border="0" width="100%" class="butianyun_document_img"><p><font size="10px">YOLO目标追踪软件运行结果
+</font></p><p><font size="10px">一：检测结果图像。
+images目录保存了
+有时间戳的检测结果图像。
+图像画面标记了：
+物体ID，
+物体运动轨迹。
+二：检测结果缩略图。
+thumb目录保存了
+检测到的目标的缩略图。
+三：检测结果概括。
+detection.json
+保存了检测到的目标的出现时刻的信息：
+目标出现的时间戳，
+目标消失的时间戳，
+持续的时间段的时长。
+四：检测结果具体。
+result.json
+保存了具体的结果信息。
+记录了每一个目标
+在什么时间点出现了，
+在什么时间点消失了，
+持续出现的时间段的时长。
+</font></p>
+        </body>
+        </html>
+    
